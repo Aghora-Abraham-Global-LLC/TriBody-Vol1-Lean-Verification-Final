@@ -1,0 +1,13 @@
+{
+  "title": "TriBody Special Series Vol. I - Lean 4.36.0 Formal Verification Archive",
+  "upload_type": "software",
+  "description": "Mathlib-free Lean 4.36.0 / Lake 5.0 standalone formal verification archive (TriBodyVol1 + TriBodyVol1Audit) for TriBody Celestial Mechanics Special Series Volume I: Unclamped 106-Bit Multi-Body Regularization and Dirac Constraint Preservation (v1.8-Quad-Ratified-Final). Verifies 40/40 KERNEL_ONLY theorems (0 sorry, 0 native_decide, 0 SAT_LRAT_CERT).",
+  "creators": [{ "name": "Ghulam-e-Shah-e-Unmani, Arya Arunachala Ananda", "affiliation": "BhutaDamaraSena R&D Labs, Aghora Abraham Global LLC" }],
+  "license": "cc-by-4.0",
+  "keywords": ["Lean 4.36.0", "TriBody", "Burdet-Ferrandiz", "Kustaanheimo-Stiefel", "Mikkola Log-H", "Double-Double D106", "Dirac Constraints", "Celestial Mechanics"],
+  "related_identifiers": [
+    { "identifier": "10.5281/zenodo.24883017", "relation": "isSupplementTo", "resource_type": "publication-preprint" },
+    { "identifier": "10.5281/zenodo.24912920", "relation": "isSupplementTo", "resource_type": "software" },
+    { "identifier": "10.5281/zenodo.24883898", "relation": "isDerivedFrom", "resource_type": "software" }
+  ]
+}

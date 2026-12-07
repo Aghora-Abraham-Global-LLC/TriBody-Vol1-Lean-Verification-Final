@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4.36.0 formal verification archive, please cite it alongside the Volume I Preprint and Companion Software."
+title: "TriBody Special Series Vol. I - Lean 4.36.0 Formal Verification Archive"
+version: "v1.8-Quad-Ratified-Final"
+date-released: "2026-12-07"
+license: "CC-BY-4.0"
+authors:
+  - family-names: "Ghulam-e-Shah-e-Unmani"
+    given-names: "Arya Arunachala Ananda"
+    affiliation: "BhutaDamaraSena R&D Labs, Aghora Abraham Global LLC"
+references:
+  - type: article
+    title: "Unclamped 106-Bit Multi-Body Regularization and Dirac Constraint Preservation"
+    doi: "10.5281/zenodo.24883017"
+  - type: software
+    title: "TriBody Special Series Vol. I Companion Software"
+    doi: "10.5281/zenodo.24912920"
